@@ -12,7 +12,22 @@ original. Mobile-first (Android now, iOS-ready), **fully offline**, buttery **60
 — open it on your phone, allow *Install from unknown sources* if asked, and play instantly. No account,
 no internet, no nonsense.
 
-<!-- Screenshots: drop entry / Morph win-line / tutorial images into aidlc-docs/release/screenshots/ and link them here. -->
+<table>
+  <tr>
+    <td align="center"><img src="aidlc-docs/release/screenshots/01-entry.png" width="240" alt="Classic or Futuristic"><br><sub>Classic or Futuristic</sub></td>
+    <td align="center"><img src="aidlc-docs/release/screenshots/02-modes.png" width="240" alt="Pick a mode"><br><sub>Pick a mode</sub></td>
+    <td align="center"><img src="aidlc-docs/release/screenshots/04-setup.png" width="240" alt="Difficulty, grid, multiplayer"><br><sub>Difficulty, grid, multiplayer</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="aidlc-docs/release/screenshots/05-futuristic-game.png" width="240" alt="Capture!"><br><sub>Capture!</sub></td>
+    <td align="center"><img src="aidlc-docs/release/screenshots/03-tutorial.png" width="240" alt="Interactive tutorial"><br><sub>Interactive tutorial</sub></td>
+    <td align="center"><img src="aidlc-docs/release/screenshots/06-morph-shapes.png" width="240" alt="Morph: I, L, Z shapes"><br><sub>Morph: I, L, Z shapes</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="aidlc-docs/release/screenshots/07-morph-game.png" width="240" alt="Morph in play"><br><sub>Morph in play</sub></td>
+    <td align="center"><img src="aidlc-docs/release/screenshots/08-morph-win.png" width="240" alt="Shape complete — win"><br><sub>Shape complete — win</sub></td>
+  </tr>
+</table>
 
 ---
 
